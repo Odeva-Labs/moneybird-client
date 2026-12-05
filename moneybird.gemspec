@@ -26,7 +26,7 @@ Gem::Specification.new do |spec|
   spec.metadata["allowed_push_host"] = "https://rubygems.org"
   spec.metadata["rubygems_mfa_required"] = "true"
 
-  spec.add_dependency "activesupport", '>= 7.2.4'
+  spec.add_dependency "activesupport", '>= 8.1.4.1'
   spec.add_dependency "faraday", ">= 2.15.1"
   spec.add_dependency "link_header", "~> 0.0.8"
 
