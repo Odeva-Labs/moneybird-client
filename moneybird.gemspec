@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "link_header", "~> 0.0.8"
 
   spec.add_development_dependency "bundler", ">= 2.7.2"
-  spec.add_development_dependency "rake", "~> 13.0"
+  spec.add_development_dependency "rake", "~> 13.4", ">= 13.4.2"
   spec.add_development_dependency "minitest", "~> 5.27"
   spec.add_development_dependency "webmock", "~> 3.1"
 end
